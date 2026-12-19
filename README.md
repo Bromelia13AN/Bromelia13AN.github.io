@@ -9,6 +9,8 @@ I study Information and Computing Science at Xi’an Jiaotong-Liverpool Universi
 
 I built an interactive 3D garden with four camera views. I used Bézier curves to animate objects, applied mipmaps to distant textures and cached the water mesh to avoid rebuilding it every frame.
 
+[Explore the garden and compare textures →](projects/underground-suzhou/)
+
 ### CPU Scheduling Simulator
 **C · Linux**
 
@@ -18,7 +20,7 @@ I implemented six scheduling policies and visualised their execution with Gantt 
 
 | Project | Focus | My contribution |
 | --- | --- | --- |
-| NetGuardian | Software-defined networking | Presented how the system detects unusual traffic, applies a temporary rule and checks that normal service resumes. |
+| [NetGuardian](projects/netguardian/) | Software-defined networking | Presented how the system detects unusual traffic, applies a temporary rule and checks that normal service resumes. |
 | Multiplayer Quiz System | Concurrent clients | Documented the server design and explained how a ten-client test checked that two rooms kept separate scores. |
 | MarketBeat Engine | Requirements engineering | Wrote acceptance criteria for indicator alerts and missing data, then mapped them to test cases. |
 
