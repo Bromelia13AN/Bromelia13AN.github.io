@@ -1,12 +1,34 @@
-# 个人主页
+# Bromelia13AN · Selected projects
 
-这是一个不需要构建步骤的静态个人网站。网站文件是 `index.html` 和 `style.css`，GitHub Pages 工作流位于 `.github/workflows/pages.yml`。
+I study Information and Computing Science at Xi’an Jiaotong-Liverpool University. My main interests are computer graphics, systems and software engineering. My research experience in mathematics has shaped how I test ideas with small examples.
 
-## 修改内容
+## Computer science
 
-在 `index.html` 中搜索并替换 `Bromelia13AN`、所在位置描述和项目内容。联系入口目前链接到 GitHub 个人主页；可以按需要改成邮箱或其他社交账号。
+### Underground Suzhou
+**C++ · OpenGL · FreeGLUT**
 
-## 发布
+I built an interactive 3D garden with four camera views. I used Bézier curves to animate objects, applied mipmaps to distant textures and cached the water mesh to avoid rebuilding it every frame.
 
-将仓库推送到 GitHub 的 `main` 分支后，Actions 会自动构建并发布到 GitHub Pages。首次发布后，可在仓库的 **Settings → Pages** 查看网站地址。
+### CPU Scheduling Simulator
+**C · Linux**
 
+I implemented six scheduling policies and visualised their execution with Gantt charts. I checked waiting, turnaround and response times by hand for cases with simultaneous arrivals, equal CPU bursts and idle periods.
+
+## Team projects
+
+| Project | Focus | My contribution |
+| --- | --- | --- |
+| NetGuardian | Software-defined networking | Presented how the system detects unusual traffic, applies a temporary rule and checks that normal service resumes. |
+| Multiplayer Quiz System | Concurrent clients | Documented the server design and explained how a ten-client test checked that two rooms kept separate scores. |
+| MarketBeat Engine | Requirements engineering | Wrote acceptance criteria for indicator alerts and missing data, then mapped them to test cases. |
+
+## Mathematics and research
+
+### Closest-Spot Parking Functions
+**Summer Undergraduate Research Fellowship · 2026**
+
+How far do cars move when their preferred spots are taken? I studied how the nearest-available-spot rule affects total displacement, tested counting conjectures on small cases and presented the findings in a research poster.
+
+## About this repository
+
+This repository contains my personal website. The project summaries describe my work without distributing coursework or team research files. The site uses HTML and CSS, with deployment configured in [the Pages workflow](.github/workflows/pages.yml).
